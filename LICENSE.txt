@@ -1,4 +1,4 @@
-Copyright (c) 2017 Rob Gillen
+Copyright (c) 2004-2026 Rob Gillen
 
 MIT License
 

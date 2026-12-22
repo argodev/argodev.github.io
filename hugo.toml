@@ -1,0 +1,19 @@
+baseURL = 'https://robgillen.com/'
+locale = 'en-us'
+title = 'Rob Gillen'
+theme = 'quire'
+
+
+[params.home]
+    title = "Rob's Digital Journal"
+    lead = "Christian, husband, father; adoption, foster care and orphan advocate. Researcher at ORNL. Security hobbyist. Occasional cyclist"
+
+[params.footer]
+    tagline = "random wanderings through technology, code, and life"
+    note = "Written on trains between Leeds and wherever the line ends. Corrections welcome: [hello@platformnotes.example](mailto:hello@platformnotes.example)."
+    copyright = "© 2026 Rob Gillen"
+
+
+[params]
+    galleryThumbnailResizeOptions = "220x q80 webp"
+    galleryImageResizeOptions = "1800x q80 webp"

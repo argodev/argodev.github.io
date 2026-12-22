@@ -1,0 +1,86 @@
+{{- $folder := .Get "folder" -}}
+{{- $caption := .Get "caption" -}}
+{{- $galleryid := .Get "id" -}}
+
+{{ $thumbnailResizeOptions := .Get "thumbnailResizeOptions" | default (.Site.Params.galleryThumbnailResizeOptions | default "300x150 q85 Lanczos") }}
+
+{{ $imageResizeOptions := .Get "imageResizeOptions" | default .Site.Params.galleryImageResizeOptions }}
+
+
+{{- $images := resources.Match (printf "%s/*.{jpg,jpeg,webp,png}" $folder) -}}
+
+
+<figure>
+  <div class="gallery">
+    {{- range $images }}
+      {{/* Get metadata from sidecar file, if present. Else an empty dictionary is used. */}}
+			{{ $metaFileName := print .Name ".meta"}}
+      {{ $metadata := slice }}
+      {{ $metadata = resources.GetMatch ($metaFileName) }}
+
+      {{ if $metadata }}
+				{{ $metadata = $metadata.Content }}
+				{{ $metadata = $metadata | unmarshal }}
+			{{ else }}
+				{{ $metadata = dict }}
+			{{ end }}
+
+      {{ $full := "" }}
+      {{ $full = .Resize ($imageResizeOptions) }}
+
+      {{ $thumbnail := "" }}
+      {{ $thumbnail = .Resize ($thumbnailResizeOptions) }}
+
+      <a href="{{ $full.RelPermalink }}" class="gallery-item glightbox" data-gallery="{{ $galleryid }}" 
+        {{ with $metadata }}
+          {{ if .Description }}
+            data-description="{{ .Description}}"
+          {{ end }}
+          {{ if .Title }}
+            data-title="{{ .Title }}"
+          {{ end }}
+        {{ end }}
+        >
+        <img
+          width="{{ $thumbnail.Width }}" height="{{ $thumbnail.Height }}"
+          src="{{ $thumbnail.RelPermalink }}" alt="{{ .Name | plainify }}"
+          class="img-fluid rounded mb-2" />
+      </a>
+    {{- end }}
+  </div>
+  <figcaption>{{ $caption }}</figcaption>
+</figure>
+
+<style>
+  /* Masonry layout styling */
+  .gallery {
+    column-count: 3;
+    column-gap: 15px;
+  }
+  .gallery-item {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 10px;
+    break-inside: avoid;
+  }
+  .gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    transition: transform 0.2s ease;
+  }
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+ 
+  @media (max-width: 992px) {
+    .gallery {
+      column-count: 2;
+    }
+  }
+  @media (max-width: 576px) {
+    .gallery {
+      column-count: 1;
+    }
+  }
+</style>

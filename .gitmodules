@@ -1,0 +1,3 @@
+[submodule "themes/quire"]
+	path = themes/quire
+	url = https://github.com/themesdev/hugo-theme-quire.git

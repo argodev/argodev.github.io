@@ -1,0 +1,16 @@
+
+{{ $original := resources.GetMatch (.Get "src") }}
+{{ with $original }}
+  {{ $webp := .Resize "700x webp q80" }}
+  {{ $jpg  := .Resize "700x q85" }}
+
+    <figure>
+        <picture>
+            <source srcset="{{ $webp.RelPermalink }}" type="image/webp">
+            <img src="{{ $jpg.RelPermalink }}" width="{{ $jpg.Width }}" height="{{ $jpg.Height }}" 
+              {{ with $.Get "alt" }} alt="{{ . }}" {{ end }}>
+        </picture>
+        {{ with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+
+{{ end }}

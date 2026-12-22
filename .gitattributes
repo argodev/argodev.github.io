@@ -1,6 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
-
 # Custom for Visual Studio
 *.cs     diff=csharp
 *.sln    merge=union
@@ -8,7 +7,6 @@
 *.vbproj merge=union
 *.fsproj merge=union
 *.dbproj merge=union
-
 # Standard to msysgit
 *.doc	 diff=astextplain
 *.DOC	 diff=astextplain
@@ -20,3 +18,64 @@
 *.PDF	 diff=astextplain
 *.rtf	 diff=astextplain
 *.RTF	 diff=astextplain
+assets/images/220601-01/01-site1.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-01/02-skinks.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-01/03-site1hammocks.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-01/04-site1firepit.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-02/02.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-02/03.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-02/04.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-02/05.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-02/01.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-03/04-waterfallhunting.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-03/05-cookingdinner.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-03/06-playingwithfire.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-03/01-coffinsprings.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-03/02-crawdadhunter.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-03/03-crawdad.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-04/01-TreesSunrise.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-04/02-ParkBoundry.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-04/03-CampgroundMorning.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-04/04-ReadyToSetOut.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-04/05-LastWaterfall.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220601-04/06-UntilNextTime.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220708/05-20220708-190035.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220708/06-20220708-203940.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220708/07-20220708-204008.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220708/01-20220708-141350.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220708/02-20220708-142041.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220708/03-20220708-142847.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220708/04-20220708-184052.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-01/20220709-064433.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-01/20220709-082326.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-01/20220709-102009.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-01/20220709-151818.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-01/20220709-152228.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-01/20220709-152340.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-01/20220709-154034.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-01/20220709-103056.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-01/20220709-103122.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-181915.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-182347.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-162759.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-173752.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-175352.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-181913.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-182034.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-182524.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-162819.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-173807.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-174757.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-02/20220709-181217.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-03/20220709-184909.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-03/20220709-190351.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-03/20220709-183904.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-03/20220709-183935.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-03/20220709-183943.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-03/20220709-184135.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-04/20220709-204055.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-04/20220709-205639.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-04/20220709-205647.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-04/20220709-205704.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-04/20220709-223815.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/220709-04/20220709-191802.jpg filter=lfs diff=lfs merge=lfs -text

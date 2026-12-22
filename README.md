@@ -1,22 +1,40 @@
 # Files and Content for https://robgillen.com
 
-This repository contains the files and supporting documents for the [Jekyll](https://jekyllrb.com/)-based blog I have sitting at http://robgillen.com. 
+This site was formerly generated via Jekyll and some artifacts remain. 
+
+Currently generated via [Hugo](https://gohugo.io/).
 
 
-```bash
-# Install/configure (only once)
-sudo gem install bundler jekyll
+## Development
 
-# install gems
-sudo bundle install
-
-# build/run site locally
-bundle exec jekyll serve
+``` bash
+hugo server
 ```
 
+Theme is Quire: https://github.com/themesdev/hugo-theme-quire
+Image Gallery is based on: https://binovarghese.com/blog/2024/11/hugo-image-gallery/
 
-Docs and info can be found here: 
-https://github.com/mmistakes/minimal-mistakes
+Intentional Directories for Hugo
+- archetypes
+- assets
+  - images
+- content
+- data
+- i18n
+- layouts
+  - shortcodes
+- static
+  - images
+
+
+
+Consider this: https://miromannino.github.io/Justified-Gallery/
+
+
+
+---
+cruft....
+
 
 
 mymaps.google.com

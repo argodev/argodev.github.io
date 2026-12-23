@@ -46,3 +46,9 @@ serve
 .jekyll-cache
 .jekyll-metadata
 .hugo_build.lock
+
+
+# ignore hugo directories
+public/
+resources/
+

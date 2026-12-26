@@ -21,3 +21,6 @@ theme = 'quire'
 [params]
     galleryThumbnailResizeOptions = "220x q80 webp"
     galleryImageResizeOptions = "1800x q80 webp"
+
+[markup.highlight]
+    lineNos = false

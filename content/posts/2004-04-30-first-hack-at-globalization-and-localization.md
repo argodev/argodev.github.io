@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'First hack at globalization and localization'
-date: 2004-04-30 00:00
+date: 2004-04-30T00:00:00
 tags:
 - general development
 - asp.net
@@ -99,24 +99,24 @@ Thread.CurrentThread.CurrentUICulture = new CultureInfo(this.Request.UserLanguag
 
 4. The last step is to test the asp.net page to see if everything works as it should.  There are a number of different ways that you can accomplish this - the following steps are the easiest that I found and assume you are using IE 6.
 
-  1. Open internet explorer
+  1. Open Internet Explorer
 
-  2. Choose Internet Options… from the Tools menu
+  2. Choose `Internet Options…` from the `Tools` menu
 
-  3. Click the button named Languages…
+  3. Click the button named `Languages…`
 
-  4. on the dialog that opens up, click Add
+  4. On the dialog that opens up, click `Add`
 
-  5. From the list, select Portuguese (Brazil) [pt-br] and click OK
+  5. From the list, select `Portuguese (Brazil) [pt-br]` and click `OK`
 
-  6. Click Add again, and select German (Germany) [de]
+  6. Click `Add` again, and select `German (Germany) [de]`
 
   7. The language displayed on the web page is based on the order in the list, so you can move the language you want to see to the top using the move up and move down buttons
 
-  8. click ok and then ok which should put you at the browser window.
+  8. Click `OK` and then `OK` which should put you at the browser window.
 Visit the web page above (or refresh the page if you are already there) and everything should change languages.
 
 Finally... if everything worked properly, you should see the site in different languages based on the order of the languages you chose in IE.
 
 ## Wrap-up
-I'm fairly pleased with how this all worked, although I'm still going to look into the notepad-style resource file as I know that this would be easier for my translation team.  I also like the fact that if I want to add support for a new language, or update the existing support I can simply copy a new *.resources file to the web server - without recompiling the app or touching the code in any way - and everything “just works“.  The final “cool“ thing is that if I was unable to procure some of the resources for a particular culture, I can simply omit them from the resources file for that language and when the framework doesn't find the requested resource string in the current culture's resource file, it will automatically look to the resource file for the default culture (configurable in the web.config file).
+I'm fairly pleased with how this all worked, although I'm still going to look into the notepad-style resource file as I know that this would be easier for my translation team.  I also like the fact that if I want to add support for a new language, or update the existing support I can simply copy a new `*.resources` file to the web server - without recompiling the app or touching the code in any way - and everything “just works“.  The final “cool“ thing is that if I was unable to procure some of the resources for a particular culture, I can simply omit them from the resources file for that language and when the framework doesn't find the requested resource string in the current culture's resource file, it will automatically look to the resource file for the default culture (configurable in the `web.config` file).

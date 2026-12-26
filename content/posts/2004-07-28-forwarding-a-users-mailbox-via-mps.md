@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Forwarding a users mailbox via MPS'
-date: 2004-07-28 00:00
+date: 2004-07-28T00:00:00
 tags:
 - provisioning
 - mps

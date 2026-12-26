@@ -27,6 +27,7 @@ Intentional Directories for Hugo
   - images
 
 
+https://blog.kkkzoz.top/hugo-admonitions/
 
 Consider this: https://miromannino.github.io/Justified-Gallery/
 

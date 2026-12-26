@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Web Service Studio'
-date: 2005-04-22 00:00
+date: 2005-04-22T00:00:00
 tags:
 - general development
 - tools

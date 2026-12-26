@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'ASP.NET 2.0 Debugging steps I should really know'
-date: 2006-11-08 00:00
+date: 2006-11-08T00:00:00
 tags:
 - general development
 - asp.net
@@ -12,6 +12,7 @@ As part of my "not-my-real-job" time, I do a little website hosting - basically 
 
 On the production server, we kept getting the following error:
 
+> [!ERROR]
 > A process serving application pool 'PublishTruth' suffered a fatal communication error with the World Wide Web Publishing Service. The process id was '3496'. The data field contains the error number.
 
 After which the application pool would shut down in an effort to protect IIS from a faulty app (actually, it would shut down after a few attempts in a short period of time).

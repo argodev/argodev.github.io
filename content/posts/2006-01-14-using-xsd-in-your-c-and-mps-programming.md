@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Using XSD in your C# and MPS programming...'
-date: 2006-01-14 00:00
+date: 2006-01-14T00:00:00
 tags:
 - general development
 - c#

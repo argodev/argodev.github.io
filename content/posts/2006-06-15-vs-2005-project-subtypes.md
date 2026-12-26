@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'VS 2005 Project Subtypes'
-date: 2006-06-15 00:00
+date: 2006-06-15T00:00:00
 tags:
 - general development
 - vs2005

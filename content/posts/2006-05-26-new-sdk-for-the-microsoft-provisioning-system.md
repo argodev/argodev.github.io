@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'New SDK for the Microsoft Provisioning System!'
-date: 2006-05-26 00:00
+date: 2006-05-26T00:00:00
 tags:
 - provisioing
 - mps
@@ -16,6 +16,7 @@ Support for Visual Studio 2003 - in general, the support for VS2K3 is not as ext
 
 Support for Visual Studio 2005 – Because of the improvements that the Visual Studio team has made to the extensibility model in VS2K5, we were able to integrate a number of features into this platform very easily. The VS2005 edtion of the SDK is a superset of the 2K3 SDK adding an updated provider base platform (more on this later), support for VB.NET providers (and other .NET languages – I’ve personally tested C++.NET and J# – although project templates are only provided for C# and VB.NET), integrated namespace/procedure browser, procedure dissassember, context menus allowing the user to submit requests and register namespaces directly from the VS code window, the ability to generate samples for methods, drag-and-drop support for quickly building namespaces, sample providers, integrated help, and much more.
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/sdk01.jpg"><img src="{{ site.url }}{{ site.baseurl }}/images/sdk01.jpg" alt="MPS"></a>
-</figure>
+{{< blog-figure 
+  src="images/sdk01.jpg" 
+  alt="MPS"
+>}}

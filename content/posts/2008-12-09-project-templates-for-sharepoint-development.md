@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Project Templates for SharePoint Development'
-date: 2008-12-09 00:00
+date: 2008-12-09T00:00:00
 tags:
 - sharepoint
 - .net

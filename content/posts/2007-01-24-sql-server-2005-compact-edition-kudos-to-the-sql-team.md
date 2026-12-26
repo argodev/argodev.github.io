@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'SQL Server 2005 Compact Edition - Kudos to the SQL Team'
-date: 2007-01-24 00:00
+date: 2007-01-24T00:00:00
 tags:
 - general development
 - sql

@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Stop (re-)Inventing the Wheel!'
-date: 2008-06-22 00:00
+date: 2008-06-22T00:00:00
 tags:
 - sharepoint
 - theory

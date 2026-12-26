@@ -1,7 +1,7 @@
 ---
 category: technology
 title: '.NET is a Smorgasbord?'
-date: 2008-11-26 00:00
+date: 2008-11-26T00:00:00
 tags:
 - general development
 - .net

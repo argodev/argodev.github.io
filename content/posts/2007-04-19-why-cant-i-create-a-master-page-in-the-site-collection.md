@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Why Can I Not Create a Master Page in the Site Collection???'
-date: 2007-04-19 00:01
+date: 2007-04-19T00:01:00
 tags:
 - sharepoint
 redirect_from:

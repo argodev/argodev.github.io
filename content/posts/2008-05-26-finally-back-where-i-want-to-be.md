@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Finally back where I want to be...'
-date: 2008-05-26 00:00
+date: 2008-05-26T00:00:00
 tags:
 - general development
 - sharepoint

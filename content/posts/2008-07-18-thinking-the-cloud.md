@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Thinking the Cloud…'
-date: 2008-07-18 00:00
+date: 2008-07-18T00:00:00
 tags:
 - cloud
 - cloud computing
@@ -22,6 +22,7 @@ Here’s the list of things I reviewed:
 
 Then, a friend recommended I look at Amazon S3 and I’m pretty glad he did. Amazon offers “Object Storage” in the cloud for very cheap prices… and expose a series of XML Web Services to interact with the service. It takes almost nothing to get setup, and there’s a number of code samples available on [CodePlex](http://codeplex.com) to illustrate working with it. I’m currently playing with a share-ware tool called BucketExplorer (~$50) that works as a file client for the service and, besides being a resource hog, is workign fairly well. The best part about this solution is that it is incredibly cheap ($0.15/GB/Month!) and I can integrate it directly into our existing admin control panel without the staff knowing that the actual data “lives someplace else”. The Internet storage has become a commodity – something that I can just assume is available… pretty slick if you ask me.
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/image_2.png"><img src="{{ site.url }}{{ site.baseurl }}/images/image_2.png" alt="Amazon Pricing"></a>
-</figure>
+{{< blog-figure 
+  src="images/image_2.png" 
+  alt="Amazon Pricing"
+>}}

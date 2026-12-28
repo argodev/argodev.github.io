@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Speaking at CodeStock'
 date: 2009-06-22T00:00:00
 tags:

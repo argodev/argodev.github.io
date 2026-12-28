@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Common API Set for Cloud Storage?'
 date: 2009-04-09T00:00:00
 tags:

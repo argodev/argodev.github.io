@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Automated Chart Generation'
 date: 2009-12-18T00:01:00
 tags:

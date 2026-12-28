@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Base Template for MOSS Master Pages'
 date: 2007-04-19T00:00:00
 tags:

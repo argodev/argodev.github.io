@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Windows Azure, Climate Data, and Microsoft Surface'
 date: 2009-12-18T00:00:00
 tags:

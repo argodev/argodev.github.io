@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Time to do some digging…'
 date: 2009-12-21T00:00:00
 tags:

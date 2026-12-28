@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Clouds and Traditional Hosting Companies'
 date: 2009-03-25T00:00:00
 tags:

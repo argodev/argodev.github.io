@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Project Templates for SharePoint Development'
 date: 2008-12-09T00:00:00
 tags:

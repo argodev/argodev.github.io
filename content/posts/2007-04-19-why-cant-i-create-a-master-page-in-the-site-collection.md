@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Why Can I Not Create a Master Page in the Site Collection???'
 date: 2007-04-19T00:01:00
 tags:

@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Welcome to the blog'
 date: 2004-01-28T00:00:00
 tags:

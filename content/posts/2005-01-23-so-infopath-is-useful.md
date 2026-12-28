@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'So... InfoPath IS useful....'
 date: 2005-01-23T00:00:00
 tags:

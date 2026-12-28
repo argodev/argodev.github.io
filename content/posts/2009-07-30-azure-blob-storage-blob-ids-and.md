@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Azure Blob Storage Blob IDs and “+”'
 date: 2009-07-30T21:35:00
 tags:

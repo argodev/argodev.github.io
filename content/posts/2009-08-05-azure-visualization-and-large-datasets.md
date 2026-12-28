@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Azure, Visualization, and Large Datasets'
 date: 2009-08-05T00:00:00
 tags:

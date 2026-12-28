@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Codestock Session'
 date: 2009-06-26T00:00:00
 tags:

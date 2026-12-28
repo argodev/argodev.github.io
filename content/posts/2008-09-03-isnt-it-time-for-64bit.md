@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Isn’t it Time for 64Bit?'
 date: 2008-09-03T00:00:00
 tags:

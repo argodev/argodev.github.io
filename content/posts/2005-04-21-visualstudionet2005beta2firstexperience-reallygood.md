@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'VisualStudio.Net.2005.Beta2(firstExperience) == Really.Good;'
 date: 2005-04-21T00:00:00
 tags:

@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: '.NET Framework 1.1 sp1 and MPS - the real story'
 date: 2004-09-24T00:00:00
 tags:

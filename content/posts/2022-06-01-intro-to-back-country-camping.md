@@ -1,5 +1,7 @@
 ---
-category: personal
+params:
+  categories:
+  - personal
 title: 'Introduction to Back-Country Camping'
 subtitle: 'Testing'
 date: "2022-06-01T13:12:00-05:00"

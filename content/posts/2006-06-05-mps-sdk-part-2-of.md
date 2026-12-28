@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'MPS SDK Part 2 of ?'
 date: 2006-06-05T00:00:00
 tags:

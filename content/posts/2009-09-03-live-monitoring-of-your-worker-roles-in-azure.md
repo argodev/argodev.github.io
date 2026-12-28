@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: '“Live” Monitoring Of Your Worker Roles in Azure'
 date: 2009-09-03T00:00:00
 tags:

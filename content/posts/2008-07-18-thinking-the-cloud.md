@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Thinking the Cloud…'
 date: 2008-07-18T00:00:00
 tags:

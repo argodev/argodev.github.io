@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'AtomPub, JSON, Azure and Large Datasets, Part 2'
 date: 2009-08-20T00:00:00
 tags:

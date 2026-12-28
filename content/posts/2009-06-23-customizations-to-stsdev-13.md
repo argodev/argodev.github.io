@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Customizations to STSDev 1.3'
 date: 2009-06-23T00:00:00
 tags:

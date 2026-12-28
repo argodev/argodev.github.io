@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'MIIS - password sync?'
 date: 2004-06-30T00:00:00
 tags:

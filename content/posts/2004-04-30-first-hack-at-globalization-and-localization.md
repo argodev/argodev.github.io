@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'First hack at globalization and localization'
 date: 2004-04-30T00:00:00
 tags:

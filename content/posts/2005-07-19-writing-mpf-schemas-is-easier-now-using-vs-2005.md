@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Writing MPF Schemas is easier now using VS 2005'
 date: 2005-07-19T00:00:00
 tags:

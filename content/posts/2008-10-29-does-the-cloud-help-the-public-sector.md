@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Does the “Cloud” help the Public Sector?'
 date: 2008-10-29T00:00:00
 tags:

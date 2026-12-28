@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'SilverLight and Paging with Azure Data'
 date: 2009-08-20T00:01:00
 tags:

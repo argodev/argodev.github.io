@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Misplaced Modifier?'
 date: 2009-03-13T00:00:00
 tags:

@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'New SDK for the Microsoft Provisioning System!'
 date: 2006-05-26T00:00:00
 tags:

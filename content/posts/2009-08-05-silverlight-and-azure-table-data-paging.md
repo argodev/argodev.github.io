@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'Silverlight and Azure Table Data Paging'
 date: 2009-08-05T00:01:00
 tags:

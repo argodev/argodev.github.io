@@ -1,5 +1,7 @@
 ---
-category: technology
+params:
+  categories:
+  - technology
 title: 'SQL Server 2005 Compact Edition - Kudos to the SQL Team'
 date: 2007-01-24T00:00:00
 tags:

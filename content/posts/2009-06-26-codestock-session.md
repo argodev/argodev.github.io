@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Codestock Session'
-date: 2009-06-26 00:00
+date: 2009-06-26T00:00:00
 tags:
 - conferences
 - sharepoint
@@ -13,7 +13,10 @@ redirect_from:
 - /blog/2009/6926/codestock-session.html
 - /2009/06/26/codestock-session/
 ---
-<img alt='Nerd Skull' src='/images/nerdSkull_logo_2009_091C8A70.png' class='blogimage img-responsive'>
+{{< blog-figure 
+  src="images/nerdSkull_logo_2009_091C8A70.png" 
+  alt="Nerd Skull"
+>}}
 
 I’d like to thank all of you who attended my session today at CodeStock. I had a great time talking with you all and sharing my experiences with SharePoint and TFS with you all.
 

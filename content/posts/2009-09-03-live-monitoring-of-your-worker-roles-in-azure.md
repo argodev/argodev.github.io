@@ -1,7 +1,7 @@
 ---
 category: technology
 title: '“Live” Monitoring Of Your Worker Roles in Azure'
-date: 2009-09-03 00:00
+date: 2009-09-03T00:00:00
 tags:
 - cloud computing
 - .net
@@ -12,9 +12,10 @@ redirect_from:
 - /2009/09/03/e2809clivee2809d-monitoring-of-your-worker-roles-in-azure/ 
 ---
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/azure_guage.png"><img src="{{ site.url }}{{ site.baseurl }}/images/azure_guage.png" alt="Azure Guage"></a>
-</figure>
+{{< blog-figure 
+  src="images/azure_guage.png" 
+  alt="Azure Guage"
+>}}
 
 I’ve been working for a bit on some larger-scale jobs targeting the Windows Azure platform and early last week had assembled a collection of worker roles that were supposed to be processing my datasets for a number of days moving forward. Unfortunately, they wouldn’t stay running. As always, they “worked on my machine”, so I naturally assumed that the problem was with the Azure platform :). I then proceeded to do what I thought was the correct action… go to the Azure portal and request that the logs be transferred to my storage account so I could review them and fix the problem. What I learned, is that there were two problems with this solution:
 

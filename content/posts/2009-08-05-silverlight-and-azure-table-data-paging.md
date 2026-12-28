@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Silverlight and Azure Table Data Paging'
-date: 2009-08-05 00:01
+date: 2009-08-05T00:01:00
 tags:
 - cloud computing
 - azure
@@ -15,9 +15,10 @@ I’m [playing around](http://rob.gillenfamily.net/post/Azure-Visualization-and-
 
 My button event handler looks quite a bit different from the MSDN sample but is pretty easy to figure out:
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/image_6BBD8CC6.png"><img src="{{ site.url }}{{ site.baseurl }}/images/image_6BBD8CC6.png" alt="Code Sample 1"></a>
-</figure>
+{{< blog-figure 
+  src="images/image_6BBD8CC6.png" 
+  alt="Code Sample 1"
+>}}
 
 I instantiate the context, create a query based on that context, cast that query as a `DataServiceQuery<t>` and then call the `BeginExecute` method passing my callback method and the query as my state object. (Note: in case you are wondering about the `Where` clause in the query above, I know that all of the data that matches the first conditional is located in a given partition within the Azure table and have found that specifying the partition greatly increases the performance).
 
@@ -25,12 +26,14 @@ My callback method (`ProcessDataRequest`) does a bit of recursion to support the
 
 The contents of the `ProcessDataRequest` method are listed below:
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/image_18A2C9D5.png"><img src="{{ site.url }}{{ site.baseurl }}/images/image_18A2C9D5.png" alt="Code Sample 2"></a>
-</figure>
+{{< blog-figure 
+  src="images/image_18A2C9D5.png" 
+  alt="Code Sample 2"
+>}}
 
 Note that unlike some samples that are [simply focusing on async data calls](http://social.msdn.microsoft.com/Forums/en-US/adodotnetdataservices/thread/86dd95e1-29d2-415c-96ba-2ffecedcdfe6) and don’t handle paging via headers, I cast the output of `EndExecute` as a `QueryOperationResponse` object which allows me to subsequently access the headers and interrogate them for the continuation keys. If I find the continuation keys, I create a new query object, set the additional query options, and execute it in the same fashion as the original call.  The `AddPointsToScreen` method simply processes the values and renders them as polygons to the screen. I’ve included it here not because there is anything special in it, but rather for completeness.
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/image_1DA50784.png"><img src="{{ site.url }}{{ site.baseurl }}/images/image_1DA50784.png" alt="Code Sample 3"></a>
-</figure>
+{{< blog-figure 
+  src="images/image_1DA50784.png" 
+  alt="Code Sample 3"
+>}}

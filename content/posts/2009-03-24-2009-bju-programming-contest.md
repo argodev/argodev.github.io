@@ -1,14 +1,17 @@
 ---
 category: technology
 title: '2009 BJU Programming Contest'
-date: 2009-03-24 00:00
+date: 2009-03-24T00:00:00
 tags:
 - general development
 - personal
 redirect_from:
 - /blog/2009/3/24/2009-bju-programming-contest.html
 ---
-<img alt='BJU' src='/images/bju_logo.jpg' class='blogimage img-responsive'>
+{{< blog-figure 
+  src="images/bju_logo.jpg" 
+  alt="BJU"
+>}}
 
 I had the privilege of being one of the alumni-judges at the annual [Bob Jones University](http://bju.edu/) Computer Science department's programming contest. This was the first time I’ve participated in this type of contest and I found it very interesting. The CS department had a fairly slick harness for executing the contest and supporting the judging in multiple languages and multiple platforms. As with anything of this nature, there were a few bumps in the road, but nothing of any consequence.
 

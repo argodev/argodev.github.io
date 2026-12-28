@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Azure Blob Storage Blob IDs and “+”'
-date: 2009-07-30 21:35
+date: 2009-07-30T21:35:00
 tags:
 - cloud computing
 - general development

@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Speaking at CodeStock'
-date: 2009-06-22 00:00
+date: 2009-06-22T00:00:00
 tags:
 - conferences
 - .net
@@ -18,6 +18,7 @@ I’m privileged to have been given the opportunity to speak at [CodeStock](http
 
 The abstract for my session is:
 
+> [!Abstract]
 > Have you been using the VS Extensions for SharePoint to create SharePoint packages and found yourself wondering how best to integrate with your source control platform and build system? Consistent packaging of SharePoint solutions can be a challenge and is not for the faint of heart. Come to this session and learn how our team utilizes TFS, Team Build, SandCastle, SharePoint Installer, and STSDev in concert to produce consistent installation packages for our SharePoint/MOSS environment.
 
 [CodeStock](http://codestock.org) is about Community. For Developers, by Developers (with love for SysAdmins and DBAs too!). Last year an idea started at CodeStock to mix Open Spaces within a traditional conference. This year we're going to crank things up to 11 and rip off the knob - and you're being drafted to help!

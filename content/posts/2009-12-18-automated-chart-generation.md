@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Automated Chart Generation'
-date: 2009-12-18 00:01
+date: 2009-12-18T00:01:00
 tags:
 - miscellaneous
 - charts
@@ -17,6 +17,7 @@ I’ve been working to automate much of this testing so we can do things in a re
 
 Thankfully, I stumbled upon something I should have remembered existed but simply hadn’t had the need to use before – the `System.Windows.Forms.DataVisualization.Charting` class. If you aren’t familiar with this assembly, it was released at PDC08 and has a companion Web class for performing similar operations in ASP.NET applications. In my basic testing I was able to build a console application that would ingest the CSV output from my testing harness and then generate some fairly nice looking charts based on that data. The following shows a chart (click the chart to see it full size) generated from ~1800 data points, and automatically generates a 50% band and 90% band allowing the viewer to very easily ascertain the averages and data points. This was generated using a combination of the FastPoint and BoxPlot chart types.
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/chartimage.png"><img src="{{ site.url }}{{ site.baseurl }}/images/chartimage.png" alt="Chart Image"></a>
-</figure>
+{{< blog-figure 
+  src="images/chartimage.png" 
+  alt="Chart Image"
+>}}

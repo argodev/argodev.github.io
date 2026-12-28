@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Azure, Visualization, and Large Datasets'
-date: 2009-08-05 00:00
+date: 2009-08-05T00:00:00
 tags:
 - cloud computing
 - azure
@@ -11,9 +11,10 @@ redirect_from:
 ---
 I’ve been working on kicking the tires of Azure’s data functions and in the process was able to get my hands on a large set of climate data for testing purposes. I’m fighting with some size issues and azure, but thought I’d start by loading up some experimental temperature runs into Azure tables and then build a visualization tool to help the viewer to wrap his/her mind around the numbers. This is my first real Silverlight app and, while it has a long way to go, it’s an interesting first stab.
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/image_211328DB.png"><img src="{{ site.url }}{{ site.baseurl }}/images/image_211328DB.png" alt="Heat Map"></a>
-</figure>
+{{< blog-figure 
+  src="images/image_211328DB.png" 
+  alt="Heat Map"
+>}}
 
 Data slowness: The first big issue I encountered (and still am) is the time it takes to pull the 8,100 data points represented above from Azure. My current start-to-finish time is just under 60 seconds which is about 50 seconds too long for my liking. I’m still kicking around some ideas of how to speed it up and what I might be able to do (server side) to improve on this, but considering I have 40k + sets of 8,100 data points (I’d like to do client-side animation of the data at some point), a minute per set is prohibitively long. Even if you only took 100 representative sets, you are still looking at a data transfer time that is unacceptable.
 

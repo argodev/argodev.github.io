@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Misplaced Modifier?'
-date: 2009-03-13 00:00
+date: 2009-03-13T00:00:00
 tags:
 - miscellaneous
 - fun
@@ -13,6 +13,9 @@ I was on a few websites this morning (go figure) and noticed a handful of visual
 
 On the page talking about being able to watch [Mix online](http://visitmix.com/News/Watch-MIX-Online-Ask-the-Gu) they, _I think_, are trying to encourage you to leave a comment.
 
-<img alt='Just Leave' src='/images/image_761F623A.png' class='blogimage img-responsive'>
+{{< blog-figure 
+  src="images/image_761F623A.png" 
+  alt="Just Leave"
+>}}
 
 Or, they really don’t like me, and are simply telling me to __leave__.

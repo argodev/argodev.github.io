@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'AtomPub, JSON, Azure, and Large Datasets'
-date: 2009-08-14 00:00
+date: 2009-08-14T00:00:00
 tags:
 - cloud computing
 - azure
@@ -12,13 +12,13 @@ redirect_from:
 - /2009/08/14/atompub-json-azure-and-large-datasets/ 
 ---
 
+> [!Important]
 > UPDATE 8/20/2009, 15:29 EST: There is some confusing content in this post (i.e. Azure storage doesn’t support JSON). [A follow up to this post with further explanation/detail is available here](http://rob.gillenfamily.net/post/AtomPub-JSON-Azure-and-Large-Datasets-Part-2.aspx)
 
----
 
+> [!Important]
 > UPDATE 8/14/2009, 17:16 EST: @smarx pointed out that this post is a bit misleading (my word) in that Azure storage doesn’t support JSON. I have a web role in place that serves the data, which, upon reflection could be introducing some time delays into the Atom feed. I will test further and update this post.
 
---- 
 
 I’m just really beginning to scratch the surface on my work on cloud computing and scientific computing but it seems that nearly every day I’m able to spend time on this I come away with something at least moderately novel. Today’s observation is, on reflection, a bit of a no-brainer but it wasn’t immediately obvious to me.
 
@@ -32,20 +32,24 @@ I’ve included some charts below showing the results of my tests. I ran the tes
 
 These first two charts show the time required to retrieve the entire slice of data. The unit of measure is seconds.
 
-<figure class="align-center" style="width: 500px">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/image_19B74A6E.png"><img src="{{ site.url }}{{ site.baseurl }}/images/image_19B74A6E.png" alt="Run Data"></a>
-</figure>
+{{< blog-figure 
+  src="images/image_19B74A6E.png" 
+  alt="Run Data"
+>}}
 
-<figure class="align-center" style="width: 500px">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/image_74B989F4.png"><img src="{{ site.url }}{{ site.baseurl }}/images/image_74B989F4.png" alt="Average Time"></a>
-</figure>
+{{< blog-figure 
+  src="images/image_74B989F4.png" 
+  alt="Average Time"
+>}}
 
 These charts show the average payload returned per request for the two different methods. In both cases, the unit of measurement is bytes.
 
-<figure class="align-center" style="width: 500px">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/image_41E98380.png"><img src="{{ site.url }}{{ site.baseurl }}/images/image_41E98380.png" alt="Run Data"></a>
-</figure>
+{{< blog-figure 
+  src="images/image_41E98380.png" 
+  alt="Run Data"
+>}}
 
-<figure class="align-center" style="width: 500px">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/image_5FCA9832.png"><img src="{{ site.url }}{{ site.baseurl }}/images/image_5FCA9832.png" alt="Average Time"></a>
-</figure>
+{{< blog-figure 
+  src="images/image_5FCA9832.png" 
+  alt="Average Time"
+>}}

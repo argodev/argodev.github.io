@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Time to do some digging…'
-date: 2009-12-21 00:00
+date: 2009-12-21T00:00:00
 tags:
 - cloud computing
 - azure
@@ -31,26 +31,30 @@ I came in this morning expecting to find the script long finished with some numb
  
 While this last step was running, I thought it might be good to go back and do some crunching on the data I had so far. The following chart represents the uploads rate from the files that successfully were uploaded on Friday/Saturday followed by the a chart showing the probability density. The mean rate was 2.74 mbits/sec with a standard deviation of 0.1968. It is interesting to note that there was no upward drift at the end of the collection of successful runs, indicating that more than likely, the “fault” was likely caused by something specific rather than being the result of a gradual shift or failure based on usage (imagine a scenario wherein as more data is populated in a container, indexes slow down, causing upload speeds to trail off).
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/uploadrate.png"><img src="{{ site.url }}{{ site.baseurl }}/images/uploadrate.png" alt="Upload Rate"></a>
-  <figcaption>Upload Speeds [click image for full size]</figcaption>
-</figure>
+{{< blog-figure 
+  src="images/uploadrate.png" 
+  alt="Upload Rate"
+  caption="Upload Speeds [click image for full size]"
+>}}
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/uploadratestddev.png"><img src="{{ site.url }}{{ site.baseurl }}/images/uploadratestddev.png" alt="Upload Rate Standard Deviation"></a>
-  <figcaption>Probability Density [click image for full size]</figcaption>
-</figure>
+{{< blog-figure 
+  src="images/uploadratestddev.png" 
+  alt="Upload Rate Standard Deviation"
+  caption="Probability Density [click image for full size]"
+>}}
 
 I then ran similar reports against the data I from this morning’s runs. I’m still in the process of generating a full report on the data, but a representative sample shows the following: The mean upload rate was 0.15 mbits/sec with a standard deviation rate of 0.0375. _This is over __17x slower__ than Friday_. This data points represented below are for three batches – the first batch used a `WriteBlockSizeInBytes` of 256K, the second used 1MB, and the third used 2MB (10 points per size). The file upload did not succeed with the 2MB size – only finished about 1/4th of the full file.
  
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/uploadspeeds.png"><img src="{{ site.url }}{{ site.baseurl }}/images/uploadspeeds.png" alt="Upload Speeds"></a>
-  <figcaption>Upload Speeds [click image for full size]</figcaption>
-</figure>
+{{< blog-figure 
+  src="images/uploadspeeds.png" 
+  alt="Upload Speeds"
+  caption="Upload Speeds [click image for full size]"
+>}}
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/uploadratestddev1.png"><img src="{{ site.url }}{{ site.baseurl }}/images/uploadratestddev1.png" alt="Upload Rate Standard Deviation"></a>
-  <figcaption>Probability Density [click image for full size]</figcaption>
-</figure>
+{{< blog-figure 
+  src="images/uploadratestddev1.png" 
+  alt="Upload Rate Standard Deviation"
+  caption="Probability Density [click image for full size]"
+>}}
 
 I’ve seen a few comments from others today that indicate the slow down may be widespread – My next course of action is to attempt to run the tests from a few different locations to hopefully eliminate my local network as the problem set and have more data with which to address the issue.

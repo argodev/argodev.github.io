@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Customizations to STSDev 1.3'
-date: 2009-06-23 00:00
+date: 2009-06-23T00:00:00
 tags:
 - conferences
 - sharepoint
@@ -33,11 +33,11 @@ As part of my session on Deployment and build using TFS and SharePoint for [Code
    
    * Updated the first overload of the `RefreshDeploymentFiles` method in `SolutionBuilder.cs` to pass the alternate bin path to the second overload of `RefreshDeploymentFiles`.
    
-   * Updated the second overload of the RefreshDeploymentFiles method in SolutionBuilder.cs to build the TargetPath from the alternateBinPath if provided and otherwise to use the default.
+   * Updated the second overload of the `RefreshDeploymentFiles` method in `SolutionBuilder.cs` to build the `TargetPath` from the `alternateBinPath` if provided and otherwise to use the default.
    
-   * Updated the second overload of the RefreshDeploymentFiles method in SolutionBuilder.cs to pass the alternateBinPath parameter to CabDdfBuilder.Create().
+   * Updated the second overload of the `RefreshDeploymentFiles` method in `SolutionBuilder.cs` to pass the `alternateBinPath` parameter to `CabDdfBuilder.Create()`.
    
-   * Updated the CompleteSolution method in SolutionBuilder.cs to pass an empty value for alternateBinPath to RefreshDeploymentFiles since, during the initial project creation, it is ok to utilize the default `/bin/debug` path.
+   * Updated the `CompleteSolution` method in `SolutionBuilder.cs` to pass an empty value for `alternateBinPath` to `RefreshDeploymentFiles` since, during the initial project creation, it is ok to utilize the default `/bin/debug` path.
 
 6. __Major Change__: When creating a project, always create a parent solution directory in the same way that Visual Studio defaults to. This is helpful when working in a source controlled environment with multiple projects in the same solution. To support this feature, the following changes were made:
    * Changed the <REFRESH /> property in `Resources\Common\Microsoft.SharePoint.targets.xml` to utilize the `$(ProjectDir)` variable rather than `$(SolutionDir)`.
@@ -48,7 +48,7 @@ As part of my session on Deployment and build using TFS and SharePoint for [Code
 
    * Changed the `Create` method of `SolutionFiles\SolutionFileBuilder.cs` to reference the `*.csproj` file in subdirectory rather than in the same directory as the `*.sln` file.
 
-   * Added a property called `ProjectDirectory` to `SolutionBuilder.cs` to hold the full path to the project directory (now distinguished from SolutionDirectory).
+   * Added a property called `ProjectDirectory` to `SolutionBuilder.cs` to hold the full path to the project directory (now distinguished from `SolutionDirectory`).
 
    * Updated the `RunCreateSolutionWizard` method in `SolutionBuilder.cs` to set the Project Directory property.
 
@@ -60,44 +60,44 @@ As part of my session on Deployment and build using TFS and SharePoint for [Code
 
    * Updated the `RefreshDeploymentFiles()` (first overload) method of `SolutionBuilder.cs` to optionally set the `ProjectDirectory` property if it isn’t already set.
 
-   * Updated the second overload of the `RefreshDeploymentFiles` method of `SolutionBuilder.cs` to set the current directory to the value of `ProjectDirectory` if it is set, and otherwise to use the SolutionDirectory value.
+   * Updated the second overload of the `RefreshDeploymentFiles` method of `SolutionBuilder.cs` to set the current directory to the value of `ProjectDirectory` if it is set, and otherwise to use the `SolutionDirectory` value.
 
-   * Updated the second overload of the `RefreshDeploymentFiles` method of `SolutionBuilder.cs` to utilize the ProjectDirectory value rather than the SolutionDirectory path.
+   * Updated the second overload of the `RefreshDeploymentFiles` method of `SolutionBuilder.cs` to utilize the ProjectDirectory value rather than the `SolutionDirectory` path.
    
-   * Updated the LoadSolutionConfigFile method in SolutionBuilder.cs to use the ProjectDirectory property and remove the pathing ambiguity that was leading to incorrect path lookups.
+   * Updated the `LoadSolutionConfigFile` method in `SolutionBuilder.cs` to use the `ProjectDirectory` property and remove the pathing ambiguity that was leading to incorrect path lookups.
 
-   * Updated the CompleteSolution method in SolutionBuilder.cs to pass the SolutionDirectory property to SolutionFileBuilder.Create() since it can no longer assume that the solution file should be in the same directory as the project file.
+   * Updated the `CompleteSolution` method in `SolutionBuilder.cs` to pass the `SolutionDirectory` property to `SolutionFileBuilder.Create()` since it can no longer assume that the solution file should be in the same directory as the project file.
 
 7. __Major Change__: Added support for the `Release|AnyCPU` project configuration to support integration with TFS Build. In support of this feature, the following changes were made:
 
    * Added `<REFRESH-TEAMBUILD>` property in   `Resources\Common\Microsoft.SharePoint.targets.xml` file. The value of this property is similar to that of `<REFRESH />` but has an additional parameter referencing the alternate bin path that TFS creates by default.
 
-   * Added a Release target in `Resources\Common\Microsoft.SharePoint.targets.xml.`This is targeted specifically at the TFS build and is therefore similar to the ReleaseBuild target but calls the $(REFRESH-TEAMBUILD) exe rather than $(REFRESH)
+   * Added a Release target in `Resources\Common\Microsoft.SharePoint.targets.xml.`This is targeted specifically at the TFS build and is therefore similar to the `ReleaseBuild` target but calls the `$(REFRESH-TEAMBUILD)` exe rather than `$(REFRESH)`
 
    * Added a “Release” value to the Configurations string array in SolutionBuilder.cs. This causes the release config to be added to the generated solution and project files.
 
-8. __Major Change__: We utilize SharePoint Installer to create a nicely-packaged version of the resulting solution making it nearly brain-dead easy to install a new solution. The only real thing unique or project-specific in a SharePoint Installer package is the setup.exe.config file that passes a number of parameters to the executable allowing it to adapt for your particular solution package. This feature change causes STSDev to generate the initial draft of this file and to add it to the solution items. To this end, the following changes were made:
+8. __Major Change__: We utilize SharePoint Installer to create a nicely-packaged version of the resulting solution making it nearly brain-dead easy to install a new solution. The only real thing unique or project-specific in a SharePoint Installer package is the `setup.exe.config` file that passes a number of parameters to the executable allowing it to adapt for your particular solution package. This feature change causes STSDev to generate the initial draft of this file and to add it to the solution items. To this end, the following changes were made:
 
-   * Created a new file, SolutionFiles\SetupConfigFileBuilder.cs to represent the template and logic for the SetupConfigFileBuilder class.
+   * Created a new file, `SolutionFiles\SetupConfigFileBuilder.cs` to represent the template and logic for the `SetupConfigFileBuilder` class.
    
-   * Updated the CompleteSolution method in SolutionBuilder.cs to call SetupConfigFileBuilder.Create and create the new config file.
+   * Updated the `CompleteSolution` method in `SolutionBuilder.cs` to call `SetupConfigFileBuilder.Create` and create the new config file.
 
-   * Updated SolutionFiles\SolutionFileBuilder.cs to include a pointer to setup.exe.config and thereby include it in the solution.
+   * Updated `SolutionFiles\SolutionFileBuilder.cs` to include a pointer to `setup.exe.config` and thereby include it in the solution.
 
 9. __Major Change__: We utilize Sand Castle and Sand Castle Help File Builder to produce developer-targeted API documents for our projects. Sand Castle Help File Builder needs a configuration file (xml) with a number of property values to configure it to run properly. This feature allows the basic file to be generated by STSDev and for it to be added to the solution items collection. To this end, the following changes were made:
 
-   * Created a new file, SolutionFiles\SandcastleHelpFileBuilder.cs to represent the template and logic for the SandcastleHelpFileBuilder class.
+   * Created a new file, `SolutionFiles\SandcastleHelpFileBuilder.cs` to represent the template and logic for the `SandcastleHelpFileBuilder` class.
 
-   * Updated the CompleteSolution method in SolutionBuilder.cs to call SandcastleHelpFileBuilder.Create and create the configuration file.
+   * Updated the CompleteSolution method in `SolutionBuilder.cs` to call `SandcastleHelpFileBuilder.Create` and create the configuration file.
 
-   * Updated SolutionFiles\SolutionFileBuilder.cs to include a pointer to the generated *.shfb file and thereby include it in the solution.
+   * Updated `SolutionFiles\SolutionFileBuilder.cs` to include a pointer to the generated `*.shfb` file and thereby include it in the solution.
 
-10. __Major Change__: By default, STSDev would not only generate manifest.xml and the ddf file, but it would add these files to the project. While in many cases this is innocous, it causes heartburn in a source-controlled environment. Firstly, purely generated files have no business being in your source tree. Secondly, since the user doesn’t edit them, once they are checked in, they are most often left as such, resulting in errors on compile because the files are marked as read only, preventing stsdev.exe from updating them properly. To this end, the CreateDeploymentFiles method of SolutionBuilder.cs has been updated to remove the calls to ProjectBuilder.AddSourceFile() following ManifestBuilder.Create() and CabDdfBuilder.Create().
+10. __Major Change__: By default, STSDev would not only generate manifest.xml and the ddf file, but it would add these files to the project. While in many cases this is innocous, it causes heartburn in a source-controlled environment. Firstly, purely generated files have no business being in your source tree. Secondly, since the user doesn’t edit them, once they are checked in, they are most often left as such, resulting in errors on compile because the files are marked as read only, preventing stsdev.exe from updating them properly. To this end, the `CreateDeploymentFiles` method of `SolutionBuilder.cs` has been updated to remove the calls to `ProjectBuilder.AddSourceFile()` following `ManifestBuilder.Create()` and `CabDdfBuilder.Create()`.
 
-11. Added an image, PlanetIcon.gif to the resources section and replaced all hard-coded references to africanpith.jpg with references to PlanetIcon.gif. This is nothing more than a branding change for the output projects and has no other affect on the program’s functionality. Affected files include: stsdev.csproj, SolutionProviders\SimpleFeatureSolutionProvider.cs (AddSolutionItems method), Builders\SourceFiles\FeatureBuilder.cs (Create method)
+11. Added an image, `PlanetIcon.gif` to the resources section and replaced all hard-coded references to `africanpith.jpg` with references to `PlanetIcon.gif`. This is nothing more than a branding change for the output projects and has no other affect on the program’s functionality. Affected files include: `stsdev.csproj`, `SolutionProviders\SimpleFeatureSolutionProvider.cs` (`AddSolutionItems` method), `Builders\SourceFiles\FeatureBuilder.cs` (Create method)
 
-12. Adjusted the InitilaizeSolutionProviders method of UserInterface\SelectSolutionType.cs to select by default the Web Part Solution (C# Assembly) project type on load rather than the empty solution. This change is nothing other than a convenience feature during testing and use (that’s almost always the project type I use).
+12. Adjusted the `InitilaizeSolutionProviders` method of `UserInterface\SelectSolutionType.cs` to select by default the Web Part Solution (C# Assembly) project type on load rather than the empty solution. This change is nothing other than a convenience feature during testing and use (that’s almost always the project type I use).
 
-13. Adjusted the RefreshDeploymentFiles method of SolutionBuilder.cs to fix some seemingly obvious bugs in Console output using incorrect values.
+13. Adjusted the `RefreshDeploymentFiles` method of `SolutionBuilder.cs` to fix some seemingly obvious bugs in Console output using incorrect values.
 
 Following the session on Friday, I’ll update this post with the actual source code and any other changes made during the presentation.

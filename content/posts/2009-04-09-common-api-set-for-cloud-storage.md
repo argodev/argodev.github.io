@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Common API Set for Cloud Storage?'
-date: 2009-04-09 00:00
+date: 2009-04-09T00:00:00
 tags:
 - cloud computing
 - aws
@@ -10,7 +10,10 @@ redirect_from:
 - /blog/2009/4/9/common-api-set-for-cloud-storage.html
 - /2009/04/09/common-api-set-for-cloud-storage/
 ---
-<img alt='Azure vs Amazon' src='/images/amazon_vs_azure_7B73CA32.png' class='blogimage img-responsive'>
+{{< blog-figure 
+  src="images/amazon_vs_azure_7B73CA32.png" 
+  alt="Azure vs Amazon"
+>}}
 
 I’m working on a project which has as one of its goals the “publishing” of some very large datasets (order of 1PB) to the “cloud” for consumption by the general populous for use in scientific research. Rather than designing/inventing our own API, our decision has been to provide an interface consistent with the APIs produced by some of the leading cloud storage providers. Our goal would be that if someone is already used to/has tooling to working with cloud data sources such as Amazon’s S3 service or Microsoft’s Azure Blob storage, those same tools/experiences should directly apply by simply changing the http endpoint.
 

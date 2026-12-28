@@ -5,13 +5,13 @@ params:
 title: 'Time to do some digging…'
 date: 2009-12-21T00:00:00
 tags:
-- cloud computing
-- azure
-- outage
-- storage
-redirect_from:
-- /blog/2009/12/21/time-to-do-some-digging.html
-- /2009/12/21/time-to-do-some-digginge280a6/ 
+  - cloud computing
+  - azure
+  - outage
+  - storage
+aliases:
+  - /blog/2009/12/21/time-to-do-some-digging.html
+  - /2009/12/21/time-to-do-some-digginge280a6/ 
 ---
 I’ve been getting my test harness and reporting tools setup for some performance baselining that I’m doing relative to cloud computing providers and when I left the office on Friday I set off a test that was uploading a collection of binary files (NetCDF files if you care) to an Azure container. I was doing nothing fancy... looping through a directory, for each file found, upload to the container using the defaults for BlobBlock and then record the duration (start/finish) for that file and the file size. The source directory contained 144 files representing roughly 58 GB of data. 32 of the files were roughly 1.5 GB each and the remainder were about 92.5 MB.
 

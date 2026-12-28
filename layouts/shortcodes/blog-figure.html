@@ -1,16 +1,37 @@
 
 {{ $original := resources.GetMatch (.Get "src") }}
+{{- $galleryid := math.Rand -}}
 {{ with $original }}
-  {{ $webp := .Resize "700x webp q80" }}
-  {{ $jpg  := .Resize "700x q85" }}
+
+  {{ $webp := . }}
+  {{ $jpg := . }}
+  {{ $full := . }}
+
+  {{ if gt .Width 700 }}
+    {{ $webp = .Resize "700x webp q80" }}
+    {{ $jpg  = .Resize "700x q85" }}
+  {{ else }}
+    {{ $webp = .Resize (print .Width "x webp q80") }}
+    {{ $jpg  = .Resize (print .Width "x jpg q85") }}
+  {{ end }}
+
+  {{ if gt .Width 1800 }}
+    {{ $full = .Resize "1800x q80 webp" }}
+  {{ else }}
+    {{ $full = .Resize (print .Width "x webp q80") }}
+  {{ end}}
 
     <figure>
-        <picture>
-            <source srcset="{{ $webp.RelPermalink }}" type="image/webp">
-            <img src="{{ $jpg.RelPermalink }}" width="{{ $jpg.Width }}" height="{{ $jpg.Height }}" 
-              {{ with $.Get "alt" }} alt="{{ . }}" {{ end }}>
-        </picture>
-        {{ with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+      <div class="gallery">
+        <a href="{{ $full.RelPermalink }}" class="gallery-item glightbox" data-gallery="{{ $galleryid }}" >
+          <picture>
+              <source srcset="{{ $webp.RelPermalink }}" type="image/webp">
+              <img src="{{ $jpg.RelPermalink }}" width="{{ $jpg.Width }}" height="{{ $jpg.Height }}" 
+                {{ with $.Get "alt" }} alt="{{ . }}" {{ end }}>
+          </picture>
+        </a>
+      </div>
+      {{ with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
     </figure>
 
 {{ end }}

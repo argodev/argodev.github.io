@@ -35,3 +35,7 @@ theme = 'quire'
   posts = "/:section/:year/:month/:day/:title/"
   personal = "/:section/:year/:month/:day/:title/"
   technology = "/:section/:year/:month/:day/:title/"
+
+[outputFormats]
+  [outputFormats.md]
+    permalinkable = true

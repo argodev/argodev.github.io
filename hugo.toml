@@ -18,9 +18,20 @@ theme = 'quire'
     copyright = "© 2026 Rob Gillen"
 
 
+# the mainSections block is important to let alternate folders
+# such as personal and technology work for holding blog posts
 [params]
     galleryThumbnailResizeOptions = "220x q80 webp"
     galleryImageResizeOptions = "1800x q80 webp"
+    mainSections = ["personal", "posts", "technology"]
 
 [markup.highlight]
     lineNos = false
+
+
+# set up our links to match the structure similar to how it was with 
+# both wordpress and Jekyll
+[permalinks]
+  posts = "/:section/:year/:month/:day/:title/"
+  personal = "/:section/:year/:month/:day/:title/"
+  technology = "/:section/:year/:month/:day/:title/"

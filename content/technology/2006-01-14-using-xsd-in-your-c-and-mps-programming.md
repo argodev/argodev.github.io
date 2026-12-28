@@ -29,7 +29,7 @@ For the most part, this approach is very interesting to me and I’ve been using
 
 * __Naming__ – for similar reasons as the previous item, my generated C# classes ended up with some pretty interesting names such as classes called keykey or keypropertytype. Probably more than the casing, it was important to me to “fix” this problem so that the resultant code was legible for the next person working on this codebase.
 
-* __Arrays vs. List<t>__ – Further complicating things is the fact that xsd.exe generates C# that uses strongly-typed arrays for collections of nodes. While these definitely work, they seem “klugy” to me as I’ve gotten rather used to Add() method of the ArrayList. Further, I’ve lately become very comfortably with strongly-typed lists (List<t>) in .NET 2.0 and really would prefer to use that programming construct instead.
+* __Arrays vs. List`<t>`__ – Further complicating things is the fact that xsd.exe generates C# that uses strongly-typed arrays for collections of nodes. While these definitely work, they seem “klugy” to me as I’ve gotten rather used to Add() method of the ArrayList. Further, I’ve lately become very comfortably with strongly-typed lists (List`<t>`) in .NET 2.0 and really would prefer to use that programming construct instead.
 
 
 I was able to work around the casing issue for switches by modifying the generated C# classes to match our coding standards and then decorating them so that the XmlSerializer knows which Xml nodes to algin with which classes. The xsd.exe tool initially genrated code that looked like the following:
@@ -71,7 +71,7 @@ What I wanted, is a property called Keys (rather than keys).  There were two tri
 [System.Xml.Serialization.XmlArrayItemAttribute(ElementName = "key", IsNullable = false)]
 ```
 
-The second step, is to decorate the property such that the the serializer knows that the Key[] array maps to the <keys/> node. This is accomplished by adding an additional decoration to the property of type XmlArray() and setting the constructor value. The following is the fully updated (at this stage) array property.
+The second step, is to decorate the property such that the the serializer knows that the Key[] array maps to the `<keys/>` node. This is accomplished by adding an additional decoration to the property of type XmlArray() and setting the constructor value. The following is the fully updated (at this stage) array property.
 
 ```c#
 [System.Xml.Serialization.XmlArray("keys")]
@@ -83,7 +83,7 @@ public Keys[] Keys
 }
 ```
 
-Next I set to work on the array issue… I really wanted to be using strongly-typed lists (List<t>) which I figured had to be possible. Come to find out, it is, and all you have to do is change the types (no futher decoration necessary) yeilding an updated signature as follows:
+Next I set to work on the array issue… I really wanted to be using strongly-typed lists (List`<t>`) which I figured had to be possible. Come to find out, it is, and all you have to do is change the types (no futher decoration necessary) yeilding an updated signature as follows:
 
 ```c#
 [System.Xml.Serialization.XmlArray("keys")]

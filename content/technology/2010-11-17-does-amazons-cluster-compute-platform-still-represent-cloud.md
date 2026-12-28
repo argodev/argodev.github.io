@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Does Amazon’s Cluster Compute Platform Still Represent Cloud Computing?'
-date: 2010-11-17 00:00
+date: 2010-11-17T00:00:00
 tags:
 - cloud computing
 - aws

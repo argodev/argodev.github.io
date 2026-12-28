@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'It has been a great 10 years'
-date: 2010-04-23 00:00
+date: 2010-04-23T00:00:00
 tags:
 - miscellaneous
 - personal

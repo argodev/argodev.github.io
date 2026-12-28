@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Containerized Computing: Onsite Demo'
-date: 2010-08-31 00:00
+date: 2010-08-31T00:00:00
 tags:
 - cloud computing
 - azure
@@ -12,9 +12,11 @@ redirect_from:
 
 As part of our cloud computing initiative we have been investigating the use of containerized computing and exploring if and where it might play a role in the computational environment where I work. In the context of this effort I have had the privilege of visiting a few different locations and seeing the containers first hand - an experience which has both answered and generated a number of questions for me.
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/header_icecube.jpg"><img src="{{ site.url }}{{ site.baseurl }}/images/header_icecube.jpg" alt="icecube"></a>
-</figure>
+{{< blog-figure 
+  src="images/header_icecube.jpg" 
+  alt="Ice Cube"
+>}}
+
 
 We have a unique opportunity in that the SGI ICE Cube demo truck is going to be on-site here Thursday and Friday September 9th and 10th. During that time the container will be available both for walk-in traffic as well as pre-scheduled, in-depth presentations. While there are a handful of different container vendors and approaches, seeing one in person will give you a baseline and framework by which to analyze others.
 

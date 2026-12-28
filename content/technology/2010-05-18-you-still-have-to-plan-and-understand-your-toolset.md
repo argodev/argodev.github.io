@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'You Still Have to Plan and Understand Your Toolset'
-date: 2010-05-18 00:00
+date: 2010-05-18T00:00:00
 tags:
 - cloud
 - theory
@@ -12,6 +12,7 @@ redirect_from:
 ---
 I just finished [reading an article](http://searchcloudcomputing.techtarget.com/news/article/0,289142,sid201_gci1512394,00.html) discussing some of the power issues and related outages at one of [Amazon’s](http://aws.amazon.com) data centers last week. While much of the article was fine and factual, I take a bit of issue with the way the article wraps up:
 
+> [!quote]
 > Users may not like being told they should fend for themselves on disaster preparedness, but that appears to be part of the price for getting everything else AWS offers.
 
 This highlights a sentiment that is unfortunately pervasive within the community of those evaluating or adopting cloud computing – that of believing that cloud computing is a panacea for all scale and datacenter problems.

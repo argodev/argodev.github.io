@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Raw HTTP Interactions from C#'
-date: 2010-08-30 00:00
+date: 2010-08-30T00:00:00
 tags:
 - general development
 - .net

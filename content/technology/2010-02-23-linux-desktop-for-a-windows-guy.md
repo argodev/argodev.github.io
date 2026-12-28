@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Linux Desktop for a Windows Guy'
-date: 2010-02-23 00:00
+date: 2010-02-23T00:00:00
 tags:
 - miscellaneous
 - linux

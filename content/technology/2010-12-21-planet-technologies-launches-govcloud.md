@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Planet Technologies Launches GovCloud'
-date: 2010-12-21 00:00
+date: 2010-12-21T00:00:00
 tags:
 - cloud computing
 redirect_from:

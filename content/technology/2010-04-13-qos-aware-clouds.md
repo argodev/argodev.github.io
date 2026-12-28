@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'QoS Aware Clouds'
-date: 2010-04-13 00:00
+date: 2010-04-13T00:00:00
 tags:
 - cloud computing
 - theory

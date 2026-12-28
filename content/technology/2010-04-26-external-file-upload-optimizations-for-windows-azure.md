@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'External File Upload Optimizations for Windows Azure'
-date: 2010-04-26 00:00
+date: 2010-04-26T00:00:00
 tags:
 - cloud
 - theory
@@ -31,9 +31,10 @@ For each file size, we calculated the average upload time (and standard deviatio
 
 Once the baseline was collected and analyzed, we updated the test harness application with some methods to split the source file into user-defined block sizes and then to upload those blocks in parallel (using the `PutBlock()` method of Azure storage). The parallelization was handled by simply relying on the Parallel Extensions to .NET to provide a `Parallel.For` loop (see linked source for specific implementation details in `Program.cs`, line 173 and following… less than 100 lines total). Once all of the blocks were uploaded, we called `PutBlockList()` to assemble/commit the file in Azure storage. For each block transferred, the MD5 was calculated and sent ensuring that the bits that arrived matched was was intended. The timer for the blocked/parallelized transfer method wraps the entire process (source file splitting, block transfer, MD5 validation, file committal). A diagram of the process is as follows:
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/ParallelAzureUploadDirect.png"><img src="{{ site.url }}{{ site.baseurl }}/images/ParallelAzureUploadDirect.png" alt="ParallelAzureUploadDirect"></a>
-</figure>
+{{< blog-figure 
+  src="images/ParallelAzureUploadDirect.png" 
+  alt="Parallel Azure Upload Direct"
+>}}
 
 We then tested the affects of blocking & parallelizing the transfers by running the updated application against the same source set and did a parameter sweep on the block size including 256KB, 512KB, 1MB, 2MB, and 4MB (our assumption was that anything lower than 256KB wasn’t worth the trouble and 4MB is the maximum size of a block supported by Azure). The raw data for the parallel tests is available via the links in the Related Resources section at the bottom of this post.
 
@@ -41,9 +42,11 @@ This data was processed and then compared against the single-threaded / non-opti
 
 Two semi-obvious points need to be made prior to reviewing the data. The first is that if the block size is larger than the source file size you will end up with a “negative optimization” due to the overhead of attempting to block and parallelize. The second is that as the files get smaller, the clock-time cost of blocking and parallelizing (overhead) is more apparent and can tend towards negative optimizations. For this reason (and is supported in the raw data provided in the linked worksheet) the charts and dialog below ignore source file sizes less than 1MB.
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/RateImprovement.png"><img src="{{ site.url }}{{ site.baseurl }}/images/RateImprovement.png" alt="RateImprovement"></a>
-</figure>
+{{< blog-figure 
+  src="images/RateImprovement.png" 
+  alt="Rate Improvement"
+>}}
+
 
 The chart above illustrates some interesting points about the results:
 
@@ -53,15 +56,17 @@ The chart above illustrates some interesting points about the results:
 - Once you pass the 250MB source file size, the difference in rate for 1MB to 4MB blocks is more-or-less constant
 - The 1MB block size gives the best average improvement (~16x) but the optimal approach would be to vary the block size based on the size of the source file.
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/RateImprovement2.png"><img src="{{ site.url }}{{ site.baseurl }}/images/RateImprovement2.png" alt="RateImprovement2"></a>
-</figure>
+{{< blog-figure 
+  src="images/RateImprovement2.png" 
+  alt="Rate Improvement 2"
+>}}
 
 The above is another view of the same data as the prior chart just with the axis changed (x-axis represents file size and plotted data shows improvement by block size). It again highlights the fact that the 1MB block size is probably the best overall size but highlights the benefits of some of the other block sizes at different source file sizes.
 
-<figure class="align-center">
-  <a href="{{ site.url }}{{ site.baseurl }}/images/DurationReduction.png"><img src="{{ site.url }}{{ site.baseurl }}/images/DurationReduction.png" alt="DurationReduction"></a>
-</figure>
+{{< blog-figure 
+  src="images/DurationReduction.png" 
+  alt="Duration Reduction"
+>}}
 
 This last chart shows the change in total duration of the file uploads based on different block sizes for the source file sizes. Nothing really new here other than this view of the data highlights the negative affects of poorly choosing a block size for smaller files.
 

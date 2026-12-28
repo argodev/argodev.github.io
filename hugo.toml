@@ -39,3 +39,42 @@ theme = 'quire'
 [outputFormats]
   [outputFormats.md]
     permalinkable = true
+
+
+[menus]
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 10
+  [[menus.main]]
+    name = "Technology"
+    pageRef = "/technology"
+    weight = 20
+  [[menus.main]]
+    name = "Personal"
+    pageRef = "/personal"
+    weight = 30
+  [[menus.main]]
+    name = "CV"
+    pageRef = ""
+    weight = 40
+  [[menus.main]]
+    name = "Archive"
+    pageRef = ""
+    weight = 50
+  [[menus.main]]
+    name = "Publications"
+    pageRef = ""
+    weight = 60
+  [[menus.main]]
+    name = "Study Topics"
+    pageRef = ""
+    weight = 70
+  [[menus.main]]
+    name = "Public Talks"
+    pageRef = ""
+    weight = 80
+  [[menus.main]]
+    name = "Reading List"
+    pageRef = ""
+    weight = 90

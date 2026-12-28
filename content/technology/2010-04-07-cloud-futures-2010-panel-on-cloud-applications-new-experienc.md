@@ -1,7 +1,7 @@
 ---
 category: technology
 title: 'Cloud Futures 2010: Panel on Cloud Applications - New Experiences and Expectations'
-date: 2010-04-07 00:00
+date: 2010-04-07T00:00:00
 tags:
 - cloud computing
 - conferences
